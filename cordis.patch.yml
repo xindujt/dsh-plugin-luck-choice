@@ -1,0 +1,4 @@
+- insert:
+    - id: luck-choice
+      name: 'dsh-plugin-luck-choice'
+      config: {}

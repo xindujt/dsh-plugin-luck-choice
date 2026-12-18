@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Luck Choice">
+  <title>Luck Choice</title>
+  <circle cx="18" cy="18" r="10.5" fill="#E9B64C"/>
+  <circle cx="18" cy="18" r="10.5" fill="none" stroke="#B77A20" stroke-width="1.5"/>
+  <circle cx="18" cy="18" r="7.5" fill="none" stroke="#FFEFB9" stroke-width="1" opacity="0.85"/>
+  <path d="M18 11.6l1.55 4.85L24.4 18l-4.85 1.55L18 24.4l-1.55-4.85L11.6 18l4.85-1.55L18 11.6Z" fill="#7A4A0A"/>
+</svg>

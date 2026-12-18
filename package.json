@@ -1,0 +1,62 @@
+{
+  "name": "dsh-plugin-luck-choice",
+  "version": "1.0.0",
+  "description": "Luck Choice: a 50/50 coin for decision hesitation, with an AI dream-reading tip module and a second confirmation draw.",
+  "license": "MIT",
+  "author": "YG",
+  "homepage": "https://github.com/xindujt/dsh-plugin-luck-choice#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xindujt/dsh-plugin-luck-choice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xindujt/dsh-plugin-luck-choice/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "decision-making",
+    "coin-flip",
+    "dream",
+    "ai"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "locale/zh.json",
+    "locale/en.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "cordis.patch.yml",
+    "docs"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "scripts": {
+    "test": "node test/host.test.mjs && node test/client-load.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "manifestVersion": 1,
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}
